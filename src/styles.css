@@ -1,0 +1,5 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #fdf6f8; }
+input:focus { border-color: #f4aebe !important; }
+button:active { opacity: .85; }
+.rh:hover .di { opacity: 1 !important; }
